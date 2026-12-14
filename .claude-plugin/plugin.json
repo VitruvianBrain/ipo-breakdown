@@ -1,0 +1,19 @@
+{
+  "name": "ipo-breakdown",
+  "version": "0.2.0",
+  "description": "Read an Indian IPO DRHP/RHP the way a diligence analyst does: red flags first, cited pages, no price from memory, no subscribe call.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/ipo-breakdown#readme",
+  "repository": "https://github.com/VitruvianBrain/ipo-breakdown",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "skills",
+    "compliance",
+    "ipo-breakdown"
+  ]
+}
