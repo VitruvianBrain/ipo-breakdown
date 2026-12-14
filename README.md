@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**IPO Breakdown** is an [Agent Skill](https://github.com/vercel-labs/skills) for coding agents and Claude. It teaches the model to read an Indian IPO **DRHP or RHP** the way a diligence or compliance reader would — not as a tip sheet.
+
+### Problem it solves
+Unconstrained chat often invents issue size or peer multiples, skips red flags, or ends with soft “subscribe / avoid” language. That is unsafe for SEBI Research Analyst / Investment Adviser framing and useless for real document work.
+
+### What this repo is
+- One runnable skill: [`skills/ipo-breakdown/SKILL.md`](./skills/ipo-breakdown/SKILL.md)
+- A locked procedure: official prospectus only → cite pages → **red flags first** → plain structure of the offer → no price from memory when the RHP still shows `[●]` → **no subscribe / buy / sell**
+- A worked example on a public RHP under [`examples/`](./examples/)
+- Shared Market Skills rules vendored in [`shared/`](./shared/)
+
+### Who it is for
+Builders and analysts who already use Claude, Claude Code, Cursor, Codex, or similar agents and want **cited, educational** IPO document reads — students, compliance learners, and personal research workflows. It is **not** a SEBI-registered research product and not affiliated with any employer.
+
+### What you should attach
+The official DRHP or RHP PDF (SEBI / exchange / company filing). News articles alone are not enough.
+
+### Install
+```bash
+npx skills add VitruvianBrain/ipo-breakdown
+```
+Then restart the agent, attach the prospectus, and run `/ipo-breakdown`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
